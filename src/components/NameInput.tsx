@@ -44,7 +44,7 @@ const NameInput: React.FC<NameInputProps> = ({ value, onChange }) => (
       onChange={e => onChange(e.target.value)}
     />
     &nbsp;&nbsp;&nbsp;&nbsp;
-    <Comment>현재 멤버: 은지, 승렬, 상윤, 선영, 영훈, 은진, 기찬, 태희, 현종, 은재, 찬영, 유진, 다영</Comment>
+    <Comment>현재 멤버: 은지, 승렬, 선영, 영훈, 은진, 기찬, 현종, 은재, 찬영, 유진, 다영, 서현</Comment>
   </InputWrapper>
 );
 
